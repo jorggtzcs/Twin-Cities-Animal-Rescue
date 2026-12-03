@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Twin Cities Animal Rescue - Contact</title>	
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<header>
+			<img src="rescue-logo_c.png" alt="logo" class="site-logo">
+			<h1>Twin Cities Animal Rescue</h1>
+			<nav aria-label="Primary">
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="services.html">Services</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+		<main>
+			<section>
+				<h2>Contact Us</h2>
+				<p>Service Area: Twin Cities metropolitan area and surrounding communities</p>
+				<p>Office Hours: Monday - Friday, 9:00 AM - 5:00 PM</p>	
+			</section>
+			<section>
+				<h2>Coordinator Message</h2>
+				<p>Thank you for your interest in volunteering or fostering with Twin Cities Animal Rescue!
+					We are always looking for passionate individuals to join our team and make a difference in the lives of pets in need.
+					Please fill out the form below, and our volunteer coordinator will reach out to you with more information.</p>
+			</section>
+			<section>
+				<h2>Volunteer or Foster Interest Form</h2>
+				<form action="#" method="POST">
+					<fieldset>
+					   <legend>Personal Information</legend>
+					   <p>
+							<label for="name">Full Name:</label>
+							<input type="text" id="name" name="name" required>
+					   </p>
+					   <p>
+					   		<label for="email">Email Address:</label>
+					   		<input type="email" id="email" name="email" required>
+					   </p>
+				    </fieldset>
+					<fieldset>
+						<legend>Inquiry Details</legend>
+						<p>
+							<label for="interest">Interest Type:</label>
+							<select id="interest" name="interest" required>
+								<option value="">Choose an option</option>
+								<option value="volunteer">Volunteer</option>
+								<option value="foster">Foster</option>
+								<option value="both">Adoption Information</option>
+							</select>
+						</p>
+						<p>
+							<label for="availability">Availability:</label>
+							<input type="text" id="availability" name="availability" placeholder="Mornings, Weekends, Evenings" required>
+						</p>
+						<p>
+							<label for="experience">Experience with Pets:</label>
+							<textarea id="experience" name="experience" rows="4" cols="40" placeholder="Describe your experience with pets..." required></textarea>
+						</p>
+						<button type="submit">Submit</button>
+					</fieldset>
+				</form>
+			</section>
+		</main>
+		<footer id="footer-copyright">
+			<p>&copy; 2026 Twin Cities Animal Rescue. All rights reserved.</p>
+		</footer>
+	</body>
+</html>
